@@ -45,7 +45,7 @@ export default function Portfolio() {
       title: 'CodeArena',
       period: 'Feb - May 2025',
       github: 'https://github.com/bmohitprasad/CodeArena',
-      live: 'https://code-arena-rho.vercel.app/student/home',
+      live: 'https://code-arena-rho.vercel.app/',
       description: 'Production-grade full-stack coding platform supporting teacher-student workflows, class-based assignments, and competitive programming submissions.',
       highlights: [
         'Architected Node.js + Express backend with modular REST APIs for authentication, class management, and submission evaluation',
